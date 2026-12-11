@@ -163,7 +163,7 @@ main:focus,.jv h2[tabindex="-1"]:focus{outline:none}
       <header class="hero-grid" style="display:grid;grid-template-columns:4fr 5fr;flex:1;align-items:center;max-width:1360px;margin:0 auto;width:100%;box-sizing:border-box;min-height:calc(100vh - 160px)">
         <div class="hero-left" style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 2vw 56px 4vw;position:relative">
           <svg viewBox="0 0 100 100" width="64" height="64" aria-hidden="true" style="position:absolute;top:9%;left:12%;animation:twinkle 4s ease-in-out infinite"><path d="M50 88 C22 68 8 52 8 34 C8 20 18 10 31 10 C40 10 46 16 50 24 C54 16 60 10 69 10 C82 10 92 20 92 34 C92 52 78 68 50 88Z" fill="var(--lav)"></path><path d="M50 88 C22 68 8 52 8 34 C8 20 18 10 31 10 C40 10 46 16 50 24 C54 16 60 10 69 10 C82 10 92 20 92 34 C92 52 78 68 50 88Z" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 9.5"></path><path d="M50.0 0.0 L53.4 41.7 L67.0 33.0 L58.3 46.6 L100.0 50.0 L58.3 53.4 L67.0 67.0 L53.4 58.3 L50.0 100.0 L46.6 58.3 L33.0 67.0 L41.7 53.4 L0.0 50.0 L41.7 46.6 L33.0 33.0 L46.6 41.7Z" transform="translate(32 26) scale(.36)" fill="var(--ink)"></path></svg>
-          <svg viewBox="0 0 100 100" width="{{ starSize }}" height="{{ starSize }}" aria-hidden="true" style="position:absolute;bottom:10%;left:8%;transform:rotate({{ starTilt }}deg)"><g filter="url(#crayon)"><path d="M50 6 L61 37 L94 38 L68 58 L78 92 L50 72 L21 91 L31 58 L5 39 L39 36 Z" fill="none" stroke="#E9A7C8" stroke-width="4.5" stroke-linejoin="round"></path><path d="M52 10 L62 39 L90 40 L67 57 L76 88 L51 70 L24 87 L33 57 L10 41 L40 38 Z" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"></path></g></svg>
+          <svg viewBox="0 0 100 100" sc-camel-width="{{ starSize }}" sc-camel-height="{{ starSize }}" aria-hidden="true" style="position:absolute;bottom:10%;left:8%;transform:rotate({{ starTilt }}deg)"><g filter="url(#crayon)"><path d="M50 6 L61 37 L94 38 L68 58 L78 92 L50 72 L21 91 L31 58 L5 39 L39 36 Z" fill="none" stroke="#E9A7C8" stroke-width="4.5" stroke-linejoin="round"></path><path d="M52 10 L62 39 L90 40 L67 57 L76 88 L51 70 L24 87 L33 57 L10 41 L40 38 Z" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"></path></g></svg>
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="position:absolute;bottom:22%;right:10%;color:var(--accent);animation:twinkle 3.4s ease-in-out .8s infinite"><path d="M12 0 Q13 11 24 12 Q13 13 12 24 Q11 13 0 12 Q11 11 12 0Z" fill="currentColor"></path></svg>
           <figure class="pearl" style="position:relative;z-index:2;margin:0;animation:floaty 7s ease-in-out infinite;border:1.5px solid var(--ink);padding:16px 16px 60px;box-shadow:5px 5px 0 var(--shadow)">
             <span class="fab-plaid" aria-hidden="true" style="position:absolute;top:-14px;left:30px;width:96px;height:28px;border:1.5px solid var(--ink);transform:rotate(-6deg);z-index:2;display:block"></span>
@@ -332,36 +332,36 @@ main:focus,.jv h2[tabindex="-1"]:focus{outline:none}
                   <text x="505" y="181" text-anchor="middle" fill="#CFB8DB" style="font-family:'IM Fell English',serif;font-style:italic;font-size:17px">what's next</text>
                   <g onClick="{{ job0.pick }}" style="cursor:pointer">
                       <circle cx="70" cy="230" r="28" fill="transparent"></circle>
-                      <circle cx="70" cy="230" r="{{ job0.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job0.ringOp }}" style="transition:all .5s ease"></circle>
-                      <path d="{{ job0.starPath }}" fill="{{ job0.starFill }}" style="transition:fill .4s ease"></path>
+                      <circle cx="70" cy="230" sc-camel-r="{{ job0.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job0.ringOp }}" style="transition:all .5s ease"></circle>
+                      <path sc-camel-d="{{ job0.starPath }}" fill="{{ job0.starFill }}" style="transition:fill .4s ease"></path>
                       <text x="70" y="280" text-anchor="middle" fill="#EADFDB" style="font-family:'IM Fell English',serif;font-style:italic;font-size:19px">JPMorganChase</text><text x="70" y="298" text-anchor="middle" fill="#CDBDB4" style="font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.14em">2018 — 2022</text>
                     </g>
                   
                     <g onClick="{{ job1.pick }}" style="cursor:pointer">
                       <circle cx="175" cy="95" r="28" fill="transparent"></circle>
-                      <circle cx="175" cy="95" r="{{ job1.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job1.ringOp }}" style="transition:all .5s ease"></circle>
-                      <path d="{{ job1.starPath }}" fill="{{ job1.starFill }}" style="transition:fill .4s ease"></path>
+                      <circle cx="175" cy="95" sc-camel-r="{{ job1.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job1.ringOp }}" style="transition:all .5s ease"></circle>
+                      <path sc-camel-d="{{ job1.starPath }}" fill="{{ job1.starFill }}" style="transition:fill .4s ease"></path>
                       <text x="175" y="45" text-anchor="middle" fill="#EADFDB" style="font-family:'IM Fell English',serif;font-style:italic;font-size:19px">Synop</text><text x="175" y="63" text-anchor="middle" fill="#CDBDB4" style="font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.14em">2022</text>
                     </g>
                   
                     <g onClick="{{ job2.pick }}" style="cursor:pointer">
                       <circle cx="240" cy="250" r="28" fill="transparent"></circle>
-                      <circle cx="240" cy="250" r="{{ job2.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job2.ringOp }}" style="transition:all .5s ease"></circle>
-                      <path d="{{ job2.starPath }}" fill="{{ job2.starFill }}" style="transition:fill .4s ease"></path>
+                      <circle cx="240" cy="250" sc-camel-r="{{ job2.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job2.ringOp }}" style="transition:all .5s ease"></circle>
+                      <path sc-camel-d="{{ job2.starPath }}" fill="{{ job2.starFill }}" style="transition:fill .4s ease"></path>
                       <text x="240" y="300" text-anchor="middle" fill="#EADFDB" style="font-family:'IM Fell English',serif;font-style:italic;font-size:19px">Intuit · Mailchimp</text><text x="240" y="318" text-anchor="middle" fill="#CDBDB4" style="font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.14em">2023 — 2024</text>
                     </g>
                   
                     <g onClick="{{ job3.pick }}" style="cursor:pointer">
                       <circle cx="390" cy="175" r="28" fill="transparent"></circle>
-                      <circle cx="390" cy="175" r="{{ job3.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job3.ringOp }}" style="transition:all .5s ease"></circle>
-                      <path d="{{ job3.starPath }}" fill="{{ job3.starFill }}" style="transition:fill .4s ease"></path>
+                      <circle cx="390" cy="175" sc-camel-r="{{ job3.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job3.ringOp }}" style="transition:all .5s ease"></circle>
+                      <path sc-camel-d="{{ job3.starPath }}" fill="{{ job3.starFill }}" style="transition:fill .4s ease"></path>
                       <text x="390" y="125" text-anchor="middle" fill="#EADFDB" style="font-family:'IM Fell English',serif;font-style:italic;font-size:19px">Rackspace</text><text x="390" y="143" text-anchor="middle" fill="#CDBDB4" style="font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.14em">2025 — 2026</text>
                     </g>
                   
                     <g onClick="{{ job4.pick }}" style="cursor:pointer">
                       <circle cx="430" cy="330" r="28" fill="transparent"></circle>
-                      <circle cx="430" cy="330" r="{{ job4.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job4.ringOp }}" style="transition:all .5s ease"></circle>
-                      <path d="{{ job4.starPath }}" fill="{{ job4.starFill }}" style="transition:fill .4s ease"></path>
+                      <circle cx="430" cy="330" sc-camel-r="{{ job4.ringR }}" fill="none" stroke="#E9C2B6" stroke-width="1.5" stroke-dasharray="3 4" opacity="{{ job4.ringOp }}" style="transition:all .5s ease"></circle>
+                      <path sc-camel-d="{{ job4.starPath }}" fill="{{ job4.starFill }}" style="transition:fill .4s ease"></path>
                       <text x="430" y="380" text-anchor="middle" fill="#EADFDB" style="font-family:'IM Fell English',serif;font-style:italic;font-size:19px">Charter · Spectrum</text><text x="430" y="398" text-anchor="middle" fill="#CDBDB4" style="font-family:'Archivo',sans-serif;font-weight:700;font-size:10px;letter-spacing:.14em">2026 — NOW</text>
                     </g>
                 </svg>
