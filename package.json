@@ -1,0 +1,23 @@
+{
+  "name": "jacolinvilla-dse",
+  "version": "1.0.0",
+  "description": "Jacqueline Villamor - Design Systems Engineer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No test specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jacolin-web/jacolinvilla-dse.git"
+  },
+  "keywords": ["portfolio", "design-systems"],
+  "author": "Jacqueline Villamor",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jacolin-web/jacolinvilla-dse/issues"
+  },
+  "homepage": "https://github.com/jacolin-web/jacolinvilla-dse#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
